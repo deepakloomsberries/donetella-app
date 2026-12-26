@@ -2,7 +2,7 @@
 
 <h1 align="center">Donetella Tasks for Android</h1>
 
-<p align="center"><a href="https://github.com/deepakloomsberries/donetella-app/raw/main/Donetella-Tasks.apk"><b>⬇&nbsp; Download the app</b></a></p>
+<p align="center"><a href="https://github.com/deepakloomsberries/donetella-app/raw/main/Donetella-Tasks.apk"><img src="download.png" width="300" alt="Download the app"></a></p>
 
 ## How to install
 
